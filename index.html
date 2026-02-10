@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedTest Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>INTERNET SPEED TEST</h1>
+        
+        <div class="dashboard">
+            <div class="metric">
+                <h3>PING</h3>
+                <div class="value" id="pingText">0</div>
+                <div class="unit">ms</div>
+            </div>
+            
+            <div class="metric main-metric">
+                <h3>DOWNLOAD</h3>
+                <div class="value" id="downloadText">0.00</div>
+                <div class="unit">Mbps</div>
+            </div>
+
+            <div class="metric">
+                <h3>UPLOAD</h3>
+                <div class="value" id="uploadText">0.00</div>
+                <div class="unit">Mbps</div>
+            </div>
+        </div>
+
+        <div class="control-area">
+            <button id="startBtn" onclick="startTest()">GO</button>
+            <p id="statusText">დააჭირეთ GO-ს ტესტის დასაწყებად</p>
+        </div>
+        
+        <div class="loader-container">
+            <div class="loader-bar" id="loaderBar"></div>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
